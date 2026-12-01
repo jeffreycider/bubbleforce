@@ -1,6 +1,9 @@
 # bubbleforce
 
-This repository contains source code for the blog post by Jeffrey Cheng and Jack Zheng.
+This repository contains source code for the blog post.
+
+Research article: [Bubbleforce: Predicting the Edge-of-Stability for Muon](https://jeffreycider.github.io/posts/bubbleforce/)
+by Jeffrey Siedar Cheng and Jack Neo Zheng.
 
 1. [Preliminaries](#preliminaries)
 2. [Start training with an experiment config](#start-training-with-an-experiment-config)
